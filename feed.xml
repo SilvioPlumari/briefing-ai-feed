@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Mon, 30 Nov 2026 12:06:56 GMT</lastBuildDate>
+      <lastBuildDate>Fri, 04 Dec 2026 12:07:00 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-04</title>
+        <description><![CDATA[Buongiorno, AI Espresso di venerdì quattro dicembre duemilaventisei. Jensen Huang al Senato risponde con una raffica di "non ricordo" e stavolta, per una volta, repubblicani e democratici sono d'accordo su qualcosa. Partiamo da qui.
+
+Mercoledì il capo degli affari legali di Nvidia, Tim Teter, aveva già passato una giornata intera chiuso in audizione davanti ai comitati della Camera. Ieri è toccato a Huang in persona, davanti alla Commissione bancaria del Senato. E non è andata meglio, anzi. Il s...]]></description>
+        <pubDate>Fri, 04 Dec 2026 12:07:00 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-04-1307</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-04.mp3" length="11528064"
+  type="audio/mpeg" />
+        <itunes:duration>11:50</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-11-30</title>
         <description><![CDATA[# AI Espresso - Lunedì 30 novembre 2026
 
@@ -31,7 +43,7 @@ Allora, Nvidia. Jensen Hu...]]></description>
         <itunes:duration>17:04</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-11-29</title>
         <description><![CDATA[Buongiorno, AI Espresso di domenica ventinove novembre duemilaventisei. Oggi vi racconto di un founder che ha costruito un'azienda di media gestita da tredici bot. E sì, ha pure l'organigramma.
 
@@ -384,18 +396,6 @@ Alphabet, la casa madre di Google, ha appena raccolto qualcosa come quarantuno m
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-02.mp3" length="10712448"
   type="audio/mpeg" />
         <itunes:duration>11:20</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-01</title>
-        <description><![CDATA[Buongiorno, AI Espresso di domenica primo novembre duemilaventisei. Oggi parliamo di soldi veri: quanto costa davvero farsi aiutare dall'intelligenza artificiale, e chi sta risparmiando migliaia di dollari all'anno solo scegliendo il piano giusto.
-
-Partiamo dalla notizia principale. È uscita un'analisi che ha passato al setaccio trentadue piani di abbonamento AI e sedici modelli API, mettendo nero su bianco quanto spendono davvero founder e startup per i loro assistenti artificiali. E la conclus...]]></description>
-        <pubDate>Sun, 01 Nov 2026 12:05:42 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-01-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-01.mp3" length="13124736"
-  type="audio/mpeg" />
-        <itunes:duration>13:37</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
