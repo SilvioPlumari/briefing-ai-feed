@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Thu, 10 Dec 2026 08:57:28 GMT</lastBuildDate>
+      <lastBuildDate>Thu, 10 Dec 2026 12:03:35 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-10</title>
+        <description><![CDATA[Buongiorno, AI Espresso di giovedì dieci dicembre duemilaventisei. Oggi parto con una notizia che ribalta un po' le gerarchie del settore: è Microsoft, cioè chi vende l'intelligenza artificiale, a chiedere ai governi di mettere dei limiti all'intelligenza artificiale. Roba rara.
+
+Partiamo da qui, perché merita tempo. Satya Nadella e Brad Smith hanno messo nero su bianco un piano in cinque punti per regolare i sistemi più rischiosi. Si parla di limiti di legge sulle capacità più pericolose, valut...]]></description>
+        <pubDate>Thu, 10 Dec 2026 12:03:35 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-10-1303</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-10.mp3" length="6370176"
+  type="audio/mpeg" />
+        <itunes:duration>6:49</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-10</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì dieci dicembre duemilaventisei. Giornata pesante, ve lo dico subito: il caso Nvidia continua a scricchiolare, le big tech dell'intelligenza artificiale lanciano un allarme congiunto sulla crittografia mondiale, e Meta porta in Italia il suo nuovo agente personale. Partiamo con calma, che c'è tanto da raccontare.
 
@@ -29,7 +41,7 @@ Cominciamo dalla storia che da settimane tiene banco: Nvidia e Jensen Huang. Il 
         <itunes:duration>10:23</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-04</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì quattro dicembre duemilaventisei. Jensen Huang al Senato risponde con una raffica di "non ricordo" e stavolta, per una volta, repubblicani e democratici sono d'accordo su qualcosa. Partiamo da qui.
 
@@ -382,20 +394,6 @@ Partiamo dalla notizia più grossa. Marvell Technologies compra Lumentum per ott
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-04.mp3" length="13665408"
   type="audio/mpeg" />
         <itunes:duration>14:17</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-03</title>
-        <description><![CDATA[# AI Espresso - Martedì 3 novembre 2026
-
-Buongiorno, AI Espresso di martedì tre novembre duemilaventisei. Sono qui con il caffè in mano e una domanda: quanto costa davvero essere nel futuro? Oggi ve lo racconto con i numeri.
-
-Partiamo da una notizia che spacca. Gemini quattro Argon, il nuovo modello di punta di Google, ha macinato quasi venticinque trilioni di token nelle prime settantadue ore dal lancio. Venticinque trilioni. Per darvi l'idea, è il triplo di quello che aveva fatto Gemini tre pu...]]></description>
-        <pubDate>Tue, 03 Nov 2026 12:06:13 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-03-1306</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-03.mp3" length="12297600"
-  type="audio/mpeg" />
-        <itunes:duration>13:00</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
