@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Fri, 04 Dec 2026 12:07:00 GMT</lastBuildDate>
+      <lastBuildDate>Thu, 10 Dec 2026 08:57:28 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-10</title>
+        <description><![CDATA[Buongiorno, AI Espresso di giovedì dieci dicembre duemilaventisei. Giornata pesante, ve lo dico subito: il caso Nvidia continua a scricchiolare, le big tech dell'intelligenza artificiale lanciano un allarme congiunto sulla crittografia mondiale, e Meta porta in Italia il suo nuovo agente personale. Partiamo con calma, che c'è tanto da raccontare.
+
+Cominciamo dalla storia che da settimane tiene banco: Nvidia e Jensen Huang. Il quadro si aggrava di giorno in giorno. Il Dipartimento di Giustizia am...]]></description>
+        <pubDate>Thu, 10 Dec 2026 08:57:28 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-10-0957</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-10.mp3" length="9707136"
+  type="audio/mpeg" />
+        <itunes:duration>10:23</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-04</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì quattro dicembre duemilaventisei. Jensen Huang al Senato risponde con una raffica di "non ricordo" e stavolta, per una volta, repubblicani e democratici sono d'accordo su qualcosa. Partiamo da qui.
 
@@ -29,7 +41,7 @@ Mercoledì il capo degli affari legali di Nvidia, Tim Teter, aveva già passato 
         <itunes:duration>11:50</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-11-30</title>
         <description><![CDATA[# AI Espresso - Lunedì 30 novembre 2026
 
@@ -384,18 +396,6 @@ Partiamo da una notizia che spacca. Gemini quattro Argon, il nuovo modello di pu
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-03.mp3" length="12297600"
   type="audio/mpeg" />
         <itunes:duration>13:00</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-02</title>
-        <description><![CDATA[Buongiorno, AI Espresso di lunedì due novembre duemilaventisei. Quando Google e Microsoft raccolgono oltre ottanta miliardi di dollari in pochi mesi per costruire data center, e poi vedono i titoli crollare perché gli investitori si spaventano dei costi, capisci che siamo in una fase nuova. E oggi cominciamo proprio da qui.
-
-Alphabet, la casa madre di Google, ha appena raccolto qualcosa come quarantuno miliardi di dollari. Quasi ventinove miliardi attraverso obbligazioni, altri dodici e mezzo ve...]]></description>
-        <pubDate>Mon, 02 Nov 2026 12:05:34 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-02-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-02.mp3" length="10712448"
-  type="audio/mpeg" />
-        <itunes:duration>11:20</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
