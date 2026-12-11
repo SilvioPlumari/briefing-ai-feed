@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Thu, 10 Dec 2026 12:03:35 GMT</lastBuildDate>
+      <lastBuildDate>Fri, 11 Dec 2026 12:04:20 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-11</title>
+        <description><![CDATA[Buongiorno, AI Espresso di venerdì undici dicembre duemilaventisei. Giornata pesante, si parte da Nvidia, che in ventiquattro ore riesce a mettere insieme uno scandalo di governance, un cambio di modello di business e un crollo in borsa. Mettetevi comodi, c'è tanta carne al fuoco.
+
+Partiamo dalla notizia più scenica. Jensen Huang, reintegrato da poco dopo le dimissioni per violazioni del codice di condotta, si è visto tagliare lo stipendio base a un dollaro, un dollaro vero, fino al duemilavento...]]></description>
+        <pubDate>Fri, 11 Dec 2026 12:04:20 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-11-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-11.mp3" length="10175616"
+  type="audio/mpeg" />
+        <itunes:duration>10:46</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-10</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì dieci dicembre duemilaventisei. Oggi parto con una notizia che ribalta un po' le gerarchie del settore: è Microsoft, cioè chi vende l'intelligenza artificiale, a chiedere ai governi di mettere dei limiti all'intelligenza artificiale. Roba rara.
 
@@ -29,7 +41,7 @@ Partiamo da qui, perché merita tempo. Satya Nadella e Brad Smith hanno messo ne
         <itunes:duration>6:49</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-10</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì dieci dicembre duemilaventisei. Giornata pesante, ve lo dico subito: il caso Nvidia continua a scricchiolare, le big tech dell'intelligenza artificiale lanciano un allarme congiunto sulla crittografia mondiale, e Meta porta in Italia il suo nuovo agente personale. Partiamo con calma, che c'è tanto da raccontare.
 
@@ -382,18 +394,6 @@ Iniziamo dall'elefante nella stanza. Ieri notte in Texas hanno eletto governator
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-05.mp3" length="13993344"
   type="audio/mpeg" />
         <itunes:duration>14:36</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-04</title>
-        <description><![CDATA[Buongiorno, AI Espresso di mercoledì quattro novembre duemilaventisei. Oggi parliamo di soldi veri e di chi controlla davvero l'intelligenza artificiale. Perché mentre tutti guardavano i modelli e i benchmark, il mercato ha fatto ottanta miliardi di dollari di acquisizioni in poche ore e i governi hanno iniziato a comprare la loro sovranità tecnologica a pacchetti azionari.
-
-Partiamo dalla notizia più grossa. Marvell Technologies compra Lumentum per ottanta miliardi di dollari, tutto in azioni. ...]]></description>
-        <pubDate>Wed, 04 Nov 2026 12:05:01 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-04-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-04.mp3" length="13665408"
-  type="audio/mpeg" />
-        <itunes:duration>14:17</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
