@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Fri, 11 Dec 2026 12:04:20 GMT</lastBuildDate>
+      <lastBuildDate>Sat, 12 Dec 2026 12:04:08 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-12</title>
+        <description><![CDATA[Buongiorno, AI Espresso di sabato dodici dicembre duemilaventisei. Si parte con una notizia che sembra uscita da una soap opera politica più che da un giornale tech: il capo di Nvidia Jensen Huang è finito davanti al Congresso americano, e non per parlare di chip.
+
+Partiamo da qui perché è la storia più pesante della settimana. Giovedì Huang ha testimoniato davanti alla commissione Intelligence della Camera, in un'audizione classificata. Il tema ufficiale era il contrabbando di chip verso la Cin...]]></description>
+        <pubDate>Sat, 12 Dec 2026 12:04:08 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-12-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-12.mp3" length="13063680"
+  type="audio/mpeg" />
+        <itunes:duration>14:02</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-11</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì undici dicembre duemilaventisei. Giornata pesante, si parte da Nvidia, che in ventiquattro ore riesce a mettere insieme uno scandalo di governance, un cambio di modello di business e un crollo in borsa. Mettetevi comodi, c'è tanta carne al fuoco.
 
@@ -29,7 +41,7 @@ Partiamo dalla notizia più scenica. Jensen Huang, reintegrato da poco dopo le d
         <itunes:duration>10:46</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-10</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì dieci dicembre duemilaventisei. Oggi parto con una notizia che ribalta un po' le gerarchie del settore: è Microsoft, cioè chi vende l'intelligenza artificiale, a chiedere ai governi di mettere dei limiti all'intelligenza artificiale. Roba rara.
 
@@ -382,18 +394,6 @@ Buongiorno, AI Espresso di venerdì sei novembre duemilaventisei. Oggi iniziamo 
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-06.mp3" length="14921856"
   type="audio/mpeg" />
         <itunes:duration>15:41</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-05</title>
-        <description><![CDATA[Buongiorno, AI Espresso di giovedì cinque novembre duemilaventisei. Stanotte l'America ha votato, e per l'intelligenza artificiale è cambiato tutto. I democratici hanno ribaltato il Texas, Meta si allea con un'azienda cinese per costruire robot umanoidi, e il capo di DeepMind ammette che Google ha sbagliato a tenere il suo chatbot nel cassetto mentre OpenAI lanciava ChatGPT. Partiamo.
-
-Iniziamo dall'elefante nella stanza. Ieri notte in Texas hanno eletto governatore e senatore democratici per la...]]></description>
-        <pubDate>Thu, 05 Nov 2026 12:07:01 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-05-1307</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-05.mp3" length="13993344"
-  type="audio/mpeg" />
-        <itunes:duration>14:36</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
