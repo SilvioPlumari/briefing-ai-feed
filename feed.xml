@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Sat, 12 Dec 2026 12:04:08 GMT</lastBuildDate>
+      <lastBuildDate>Sun, 13 Dec 2026 12:03:35 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-13</title>
+        <description><![CDATA[Buongiorno, AI Espresso di domenica tredici dicembre duemilaventisei. Si parte con una storia che sembra una barzelletta ma è tutta vera: ventiquattro giorni per passare dal modello peggiore mai rilasciato al modello migliore mai fatto. Stesso modello, stessa azienda. Vi spiego tutto, ma prima facciamo un giro completo sulla giornata, perché oggi c'è davvero tanta carne al fuoco tra OpenAI, Nvidia e un Nobel che continua a suonare l'allarme.
+
+Partiamo proprio da lui, Geoffrey Hinton. Premio Nobe...]]></description>
+        <pubDate>Sun, 13 Dec 2026 12:03:35 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-13-1303</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-13.mp3" length="10727808"
+  type="audio/mpeg" />
+        <itunes:duration>11:18</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-12</title>
         <description><![CDATA[Buongiorno, AI Espresso di sabato dodici dicembre duemilaventisei. Si parte con una notizia che sembra uscita da una soap opera politica più che da un giornale tech: il capo di Nvidia Jensen Huang è finito davanti al Congresso americano, e non per parlare di chip.
 
@@ -29,7 +41,7 @@ Partiamo da qui perché è la storia più pesante della settimana. Giovedì Huan
         <itunes:duration>14:02</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-11</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì undici dicembre duemilaventisei. Giornata pesante, si parte da Nvidia, che in ventiquattro ore riesce a mettere insieme uno scandalo di governance, un cambio di modello di business e un crollo in borsa. Mettetevi comodi, c'è tanta carne al fuoco.
 
@@ -381,19 +393,6 @@ Cominciamo dalla notizia più grossa. Jensen Huang, amministratore delegato di N
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-07.mp3" length="13843968"
   type="audio/mpeg" />
         <itunes:duration>14:22</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-06</title>
-        <description><![CDATA[# AI Espresso - Venerdì 6 novembre 2026
-
-Buongiorno, AI Espresso di venerdì sei novembre duemilaventisei. Oggi iniziamo con una storia che mi ha colpito davvero: Geoffrey Hinton, premio Nobel per la Fisica e uno dei padri fondatori dell'intelligenza artificiale, ha risposto a una domanda apparentemente semplice. Se potesse dare una sola istruzione morale a una futura superintelligenza, quale sceglierebbe? La sua risposta è stata una parola sola: empatia. Non obbedienza, non efficienza. Empatia.
-...]]></description>
-        <pubDate>Fri, 06 Nov 2026 12:06:55 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-06-1306</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-06.mp3" length="14921856"
-  type="audio/mpeg" />
-        <itunes:duration>15:41</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
