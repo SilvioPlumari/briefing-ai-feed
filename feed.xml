@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Sun, 13 Dec 2026 12:03:35 GMT</lastBuildDate>
+      <lastBuildDate>Mon, 14 Dec 2026 12:04:57 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-14</title>
+        <description><![CDATA[Buongiorno, AI Espresso di lunedì quattordici dicembre duemilaventisei. Oggi parliamo di fiducia: quella che Google ha appena tolto a un fornitore da venti miliardi di dollari, quella che gli agenti AI si stanno imparando a dare tra loro, e quella che i mercati non riescono più a dare a Oracle. Partiamo.
+
+La notizia che apre la giornata arriva dagli Stati Uniti. Google ha sospeso la collaborazione con Mercor, l'azienda che recluta avvocati, ingegneri e banchieri per costruire dati di addestramen...]]></description>
+        <pubDate>Mon, 14 Dec 2026 12:04:57 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-14-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-14.mp3" length="10430592"
+  type="audio/mpeg" />
+        <itunes:duration>11:16</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-13</title>
         <description><![CDATA[Buongiorno, AI Espresso di domenica tredici dicembre duemilaventisei. Si parte con una storia che sembra una barzelletta ma è tutta vera: ventiquattro giorni per passare dal modello peggiore mai rilasciato al modello migliore mai fatto. Stesso modello, stessa azienda. Vi spiego tutto, ma prima facciamo un giro completo sulla giornata, perché oggi c'è davvero tanta carne al fuoco tra OpenAI, Nvidia e un Nobel che continua a suonare l'allarme.
 
@@ -29,7 +41,7 @@ Partiamo proprio da lui, Geoffrey Hinton. Premio Nobe...]]></description>
         <itunes:duration>11:18</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-12</title>
         <description><![CDATA[Buongiorno, AI Espresso di sabato dodici dicembre duemilaventisei. Si parte con una notizia che sembra uscita da una soap opera politica più che da un giornale tech: il capo di Nvidia Jensen Huang è finito davanti al Congresso americano, e non per parlare di chip.
 
@@ -379,20 +391,6 @@ Partiamo da un diciassettenne che si chiama Elliot Lindberg. Questo ragazzo avev
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-08.mp3" length="7574400"
   type="audio/mpeg" />
         <itunes:duration>7:53</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-07</title>
-        <description><![CDATA[# AI ESPRESSO
-
-Buongiorno, AI Espresso di sabato sette novembre duemilaventisei. Nvidia nei guai con il Congresso americano, Anthropic che lancia la finanza personale e intanto si scopre che l'intelligenza artificiale sta letteralmente raddoppiando la velocità con cui sviluppa se stessa. Giornata piena, partiamo.
-
-Cominciamo dalla notizia più grossa. Jensen Huang, amministratore delegato di Nvidia, è stato convocato dal Congresso degli Stati Uniti per un briefing a porte chiuse il diciotto novem...]]></description>
-        <pubDate>Sat, 07 Nov 2026 12:06:48 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-07-1306</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-07.mp3" length="13843968"
-  type="audio/mpeg" />
-        <itunes:duration>14:22</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
