@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Mon, 14 Dec 2026 12:04:57 GMT</lastBuildDate>
+      <lastBuildDate>Tue, 15 Dec 2026 12:05:07 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-15</title>
+        <description><![CDATA[Buongiorno, AI Espresso di martedì quindici dicembre duemilaventisei. Oggi si parla soprattutto di soldi: chi ne brucia, chi ne manca e chi prova a tenere le chiavi del sistema. Partiamo dal fatto più duro della giornata.
+
+Oracle ha chiuso il trimestre di novembre con ricavi per ventidue miliardi di dollari, in crescita del trentotto per cento, grazie al cloud per l'intelligenza artificiale che è arrivato online più veloce del previsto. Bella notizia. Quella brutta è che per arrivarci Oracle ha ...]]></description>
+        <pubDate>Tue, 15 Dec 2026 12:05:07 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-15-1305</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-15.mp3" length="11938176"
+  type="audio/mpeg" />
+        <itunes:duration>12:47</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-14</title>
         <description><![CDATA[Buongiorno, AI Espresso di lunedì quattordici dicembre duemilaventisei. Oggi parliamo di fiducia: quella che Google ha appena tolto a un fornitore da venti miliardi di dollari, quella che gli agenti AI si stanno imparando a dare tra loro, e quella che i mercati non riescono più a dare a Oracle. Partiamo.
 
@@ -29,7 +41,7 @@ La notizia che apre la giornata arriva dagli Stati Uniti. Google ha sospeso la c
         <itunes:duration>11:16</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-13</title>
         <description><![CDATA[Buongiorno, AI Espresso di domenica tredici dicembre duemilaventisei. Si parte con una storia che sembra una barzelletta ma è tutta vera: ventiquattro giorni per passare dal modello peggiore mai rilasciato al modello migliore mai fatto. Stesso modello, stessa azienda. Vi spiego tutto, ma prima facciamo un giro completo sulla giornata, perché oggi c'è davvero tanta carne al fuoco tra OpenAI, Nvidia e un Nobel che continua a suonare l'allarme.
 
@@ -379,18 +391,6 @@ Allora, prima di tutto cerchiamo di capire cosa sappiamo. Nvidia ha diffuso una 
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-09.mp3" length="12374400"
   type="audio/mpeg" />
         <itunes:duration>13:25</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-08</title>
-        <description><![CDATA[Buongiorno, AI Espresso di domenica otto novembre duemilaventisei. Oggi parliamo di una cosa che vi sarà capitata almeno una volta: mandare un'email a freddo sperando di ottenere qualcosa. Un lavoro, una collaborazione, un cliente. Ecco, c'è chi l'ha fatto così bene da cambiare completamente traiettoria, e stamattina vi racconto come.
-
-Partiamo da un diciassettenne che si chiama Elliot Lindberg. Questo ragazzo aveva un problema concreto: doveva collegare il sito web di un cliente a Shopify, e st...]]></description>
-        <pubDate>Sun, 08 Nov 2026 12:04:00 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-08-1304</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-08.mp3" length="7574400"
-  type="audio/mpeg" />
-        <itunes:duration>7:53</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
