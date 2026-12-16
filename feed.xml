@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Tue, 15 Dec 2026 12:05:07 GMT</lastBuildDate>
+      <lastBuildDate>Wed, 16 Dec 2026 12:08:17 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-16</title>
+        <description><![CDATA[Buongiorno, AI Espresso di mercoledì sedici dicembre duemilaventisei. Oggi parliamo di agenti che prendono in mano il mouse al posto vostro, di cifre miliardarie che nessuno ha davvero verificato, e di un titolo in borsa che continua a scendere senza trovare il fondo. Partiamo.
+
+Cominciamo dagli agenti, perché la notizia del giorno è che l'intelligenza artificiale sta uscendo dalla chat e si mette alla tastiera. OpenAI ha lanciato Skydive, un sistema che guida il Mac con la voce, vede lo schermo...]]></description>
+        <pubDate>Wed, 16 Dec 2026 12:08:17 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-16-1308</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-16.mp3" length="11282688"
+  type="audio/mpeg" />
+        <itunes:duration>12:12</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-15</title>
         <description><![CDATA[Buongiorno, AI Espresso di martedì quindici dicembre duemilaventisei. Oggi si parla soprattutto di soldi: chi ne brucia, chi ne manca e chi prova a tenere le chiavi del sistema. Partiamo dal fatto più duro della giornata.
 
@@ -29,7 +41,7 @@ Oracle ha chiuso il trimestre di novembre con ricavi per ventidue miliardi di do
         <itunes:duration>12:47</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-14</title>
         <description><![CDATA[Buongiorno, AI Espresso di lunedì quattordici dicembre duemilaventisei. Oggi parliamo di fiducia: quella che Google ha appena tolto a un fornitore da venti miliardi di dollari, quella che gli agenti AI si stanno imparando a dare tra loro, e quella che i mercati non riescono più a dare a Oracle. Partiamo.
 
@@ -379,18 +391,6 @@ Facciamo ordine. Qualche giorno fa Nvidia aveva annun...]]></description>
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-10.mp3" length="13457664"
   type="audio/mpeg" />
         <itunes:duration>14:19</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-09</title>
-        <description><![CDATA[Buongiorno, AI Espresso di lunedì nove novembre duemilaventisei. Benvenuti a questa puntata dove partiamo subito con un casino piuttosto serio: Nvidia ha annunciato ieri sera che il consiglio di amministrazione ha avviato un'indagine indipendente su segnalazioni secondo cui il CEO Jensen Huang sarebbe stato preso di mira da un'operazione di intelligence straniera. Sì, avete capito bene.
-
-Allora, prima di tutto cerchiamo di capire cosa sappiamo. Nvidia ha diffuso una nota in cui dice che il board...]]></description>
-        <pubDate>Mon, 09 Nov 2026 12:06:10 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-09-1306</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-09.mp3" length="12374400"
-  type="audio/mpeg" />
-        <itunes:duration>13:25</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
