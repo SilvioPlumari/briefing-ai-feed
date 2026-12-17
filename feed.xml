@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Wed, 16 Dec 2026 12:08:17 GMT</lastBuildDate>
+      <lastBuildDate>Thu, 17 Dec 2026 12:05:37 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-17</title>
+        <description><![CDATA[Buongiorno, AI Espresso di giovedì 17 dicembre 2026. Partiamo con una notizia che fa da filo conduttore a tutta la puntata di oggi: Time ha eletto Dario Amodei, cofondatore e amministratore delegato di Anthropic, persona dell'anno 2026. Vediamo perché conta, e scopriamo che dietro c'è molto di più.
+
+Allora, Amodei ha quarantatré anni ed è il secondo anno di fila che Time dedica la sua copertina più importante all'intelligenza artificiale. L'anno scorso il titolo era andato collettivamente agli "...]]></description>
+        <pubDate>Thu, 17 Dec 2026 12:05:37 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-17-1305</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-17.mp3" length="11147520"
+  type="audio/mpeg" />
+        <itunes:duration>12:10</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-16</title>
         <description><![CDATA[Buongiorno, AI Espresso di mercoledì sedici dicembre duemilaventisei. Oggi parliamo di agenti che prendono in mano il mouse al posto vostro, di cifre miliardarie che nessuno ha davvero verificato, e di un titolo in borsa che continua a scendere senza trovare il fondo. Partiamo.
 
@@ -29,7 +41,7 @@ Cominciamo dagli agenti, perché la notizia del giorno è che l'intelligenza art
         <itunes:duration>12:12</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-15</title>
         <description><![CDATA[Buongiorno, AI Espresso di martedì quindici dicembre duemilaventisei. Oggi si parla soprattutto di soldi: chi ne brucia, chi ne manca e chi prova a tenere le chiavi del sistema. Partiamo dal fatto più duro della giornata.
 
@@ -381,16 +393,6 @@ Facciamo ordine. Qualche giorno fa Nvidia aveva annun...]]></description>
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-11.mp3" length="14577792"
   type="audio/mpeg" />
         <itunes:duration>15:03</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-10</title>
-        <description><![CDATA[Buongiorno, AI Espresso di martedì dieci novembre duemilaventisei. Jensen Huang potrebbe dover lasciare Nvidia. Lo dice The Information, che ieri ha pubblicato un'analisi chirurgica: le indagini sul rapporto tra il CEO e una presunta spia cinese sono diventate così ingombranti che la sua permanenza rischia di danneggiare l'azienda più del suo addio. E intanto il mercato ha già iniziato a guardare altrove: ieri AMD ha guadagnato oltre il dodici per cento, Broadcom quasi il nove. Nvidia? Giù del c...]]></description>
-        <pubDate>Tue, 10 Nov 2026 12:05:13 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-10-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-10.mp3" length="13457664"
-  type="audio/mpeg" />
-        <itunes:duration>14:19</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
