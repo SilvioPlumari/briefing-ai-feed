@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Thu, 17 Dec 2026 12:05:37 GMT</lastBuildDate>
+      <lastBuildDate>Fri, 18 Dec 2026 12:04:22 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-18</title>
+        <description><![CDATA[Buongiorno, AI Espresso di venerdì diciotto dicembre duemilaventisei. Oggi partiamo da un numero che fa girare la testa: duemilaquattrocento miliardi di dollari. È la valutazione che il mercato ha appena dato ad Anthropic. E da lì si apre una giornata fittissima, tra soldi, controllo degli agenti, accuse incrociate sulla sicurezza e anche, finalmente, un po' di intelligenza artificiale che ci aiuta a vivere meglio. Mettetevi comodi, si parte.
+
+Allora, Anthropic. Il titolo ha chiuso a centotrentu...]]></description>
+        <pubDate>Fri, 18 Dec 2026 12:04:22 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-18-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-18.mp3" length="10765056"
+  type="audio/mpeg" />
+        <itunes:duration>11:22</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-17</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì 17 dicembre 2026. Partiamo con una notizia che fa da filo conduttore a tutta la puntata di oggi: Time ha eletto Dario Amodei, cofondatore e amministratore delegato di Anthropic, persona dell'anno 2026. Vediamo perché conta, e scopriamo che dietro c'è molto di più.
 
@@ -29,7 +41,7 @@ Allora, Amodei ha quarantatré anni ed è il secondo anno di fila che Time dedic
         <itunes:duration>12:10</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-16</title>
         <description><![CDATA[Buongiorno, AI Espresso di mercoledì sedici dicembre duemilaventisei. Oggi parliamo di agenti che prendono in mano il mouse al posto vostro, di cifre miliardarie che nessuno ha davvero verificato, e di un titolo in borsa che continua a scendere senza trovare il fondo. Partiamo.
 
@@ -383,16 +395,6 @@ Facciamo ordine. Qualche giorno fa Nvidia aveva annun...]]></description>
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-12.mp3" length="15341568"
   type="audio/mpeg" />
         <itunes:duration>16:09</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-11</title>
-        <description><![CDATA[Buongiorno, AI Espresso di mercoledì undici novembre duemilaventisei. Cominciamo subito con il terremoto che sta scuotendo Nvidia: ieri sera il presidente Trump ha confermato che l'FBI sta indagando sulla relazione tra Jensen Huang, CEO di Nvidia, e Alice Huang, un'imprenditrice cinese sospettata di collaborare con i servizi segreti di Pechino. Trump, in una conferenza stampa improvvisata, ha detto di aver parlato con Huang e lo ha definito "un uomo molto onorevole", ma l'aria si fa pesante. Il ...]]></description>
-        <pubDate>Wed, 11 Nov 2026 12:05:53 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-11-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-11.mp3" length="14577792"
-  type="audio/mpeg" />
-        <itunes:duration>15:03</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
