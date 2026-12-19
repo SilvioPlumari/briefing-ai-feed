@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Fri, 18 Dec 2026 12:04:22 GMT</lastBuildDate>
+      <lastBuildDate>Sat, 19 Dec 2026 12:04:54 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-19</title>
+        <description><![CDATA[Buongiorno, AI Espresso di sabato diciannove dicembre duemilaventisei. Oggi si parla di interruttori nascosti nei chip, di controllori che proteggono chi controllano, e di una AI che guarda uno schermo e ci costruisce sopra un programma. Partiamo dalla notizia più pesante della settimana.
+
+Washington vuole un interruttore dentro i chip di intelligenza artificiale. Il segretario al Commercio americano, Howard Lutnick, lo ha detto chiaro davanti al Senato giovedì scorso, durante un'audizione durat...]]></description>
+        <pubDate>Sat, 19 Dec 2026 12:04:54 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-19-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-19.mp3" length="12218880"
+  type="audio/mpeg" />
+        <itunes:duration>13:03</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-18</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì diciotto dicembre duemilaventisei. Oggi partiamo da un numero che fa girare la testa: duemilaquattrocento miliardi di dollari. È la valutazione che il mercato ha appena dato ad Anthropic. E da lì si apre una giornata fittissima, tra soldi, controllo degli agenti, accuse incrociate sulla sicurezza e anche, finalmente, un po' di intelligenza artificiale che ci aiuta a vivere meglio. Mettetevi comodi, si parte.
 
@@ -29,7 +41,7 @@ Allora, Anthropic. Il titolo ha chiuso a centotrentu...]]></description>
         <itunes:duration>11:22</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-17</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì 17 dicembre 2026. Partiamo con una notizia che fa da filo conduttore a tutta la puntata di oggi: Time ha eletto Dario Amodei, cofondatore e amministratore delegato di Anthropic, persona dell'anno 2026. Vediamo perché conta, e scopriamo che dietro c'è molto di più.
 
@@ -381,20 +393,6 @@ Facciamo un passo indietro per capire come siamo arrivati qui, pe...]]></descrip
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-13.mp3" length="18522240"
   type="audio/mpeg" />
         <itunes:duration>19:43</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-12</title>
-        <description><![CDATA[# AI Espresso - Giovedì 12 novembre 2026
-
-Buongiorno, AI Espresso di giovedì dodici novembre duemilaventisei. E cominciamo subito con la bomba: il CEO di Nvidia, Jensen Huang, potrebbe essere sul punto di lasciare l'azienda. Dopo giorni di indiscrezioni su una presunta operazione di intelligence cinese che lo avrebbe preso di mira, ieri sera il consiglio di amministrazione si è riunito per decidere il suo futuro. E la situazione è esplosiva.
-
-Facciamo ordine. Qualche giorno fa Nvidia aveva annun...]]></description>
-        <pubDate>Thu, 12 Nov 2026 12:05:25 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-12-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-12.mp3" length="15341568"
-  type="audio/mpeg" />
-        <itunes:duration>16:09</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
