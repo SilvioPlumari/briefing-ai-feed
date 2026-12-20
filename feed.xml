@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Sat, 19 Dec 2026 12:04:54 GMT</lastBuildDate>
+      <lastBuildDate>Sun, 20 Dec 2026 12:04:04 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-20</title>
+        <description><![CDATA[Buongiorno, AI Espresso di domenica venti dicembre duemilaventisei. Oggi si parte da una notizia che fa tremare un intero settore: forse gli eserciti di agenti artificiali non servono a niente. O quasi.
+
+Partiamo da qui, perché è la notizia del giorno. Cambridge e Google Cloud AI Research hanno pubblicato uno studio che mette in discussione uno dei dogmi più venduti degli ultimi due anni: l'idea che per risolvere problemi complessi serva un'orchestra di agenti artificiali che si parlano tra loro...]]></description>
+        <pubDate>Sun, 20 Dec 2026 12:04:04 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-20-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-20.mp3" length="8391552"
+  type="audio/mpeg" />
+        <itunes:duration>8:52</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-19</title>
         <description><![CDATA[Buongiorno, AI Espresso di sabato diciannove dicembre duemilaventisei. Oggi si parla di interruttori nascosti nei chip, di controllori che proteggono chi controllano, e di una AI che guarda uno schermo e ci costruisce sopra un programma. Partiamo dalla notizia più pesante della settimana.
 
@@ -29,7 +41,7 @@ Washington vuole un interruttore dentro i chip di intelligenza artificiale. Il s
         <itunes:duration>13:03</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-18</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì diciotto dicembre duemilaventisei. Oggi partiamo da un numero che fa girare la testa: duemilaquattrocento miliardi di dollari. È la valutazione che il mercato ha appena dato ad Anthropic. E da lì si apre una giornata fittissima, tra soldi, controllo degli agenti, accuse incrociate sulla sicurezza e anche, finalmente, un po' di intelligenza artificiale che ci aiuta a vivere meglio. Mettetevi comodi, si parte.
 
@@ -379,20 +391,6 @@ Partiamo da Nvidia perché è im...]]></description>
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-14.mp3" length="15172608"
   type="audio/mpeg" />
         <itunes:duration>15:50</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-13</title>
-        <description><![CDATA[# AI Espresso - Venerdì 13 novembre 2026
-
-Buongiorno, AI Espresso di venerdì tredici novembre duemilaventisei. E cominciamo proprio dalla notizia che sta scuotendo l'intera industria tech: Jensen Huang, il fondatore di Nvidia, si è dimesso. Proprio così, l'uomo con il giubbotto di pelle che per trentatré anni ha costruito l'azienda che oggi fornisce i chip a tutto l'ecosistema dell'intelligenza artificiale, ha lasciato ieri sera.
-
-Facciamo un passo indietro per capire come siamo arrivati qui, pe...]]></description>
-        <pubDate>Fri, 13 Nov 2026 12:07:47 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-13-1307</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-13.mp3" length="18522240"
-  type="audio/mpeg" />
-        <itunes:duration>19:43</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
