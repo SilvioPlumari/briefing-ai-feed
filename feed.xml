@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Sun, 20 Dec 2026 12:04:04 GMT</lastBuildDate>
+      <lastBuildDate>Mon, 21 Dec 2026 14:08:00 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-21</title>
+        <description><![CDATA[Buongiorno, AI Espresso di lunedì ventuno dicembre duemilaventisei. Oggi partiamo da una notizia che sta facendo discutere tutto il settore: Anthropic chiude a chiave una parte di Claude, e lo fa proprio mentre i suoi sistemi interni restano liberi di fare quello che vietano a te.
+
+Partiamo da qui perché è la storia del giorno, raccontata sia da Rivista punto A I che da The Information, e vale la pena unirle. Dal prossimo modello Opus, Claude non ti aiuterà più su alcune attività chiave del prea...]]></description>
+        <pubDate>Mon, 21 Dec 2026 14:08:00 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-21-1508</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-21.mp3" length="10215168"
+  type="audio/mpeg" />
+        <itunes:duration>10:46</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-20</title>
         <description><![CDATA[Buongiorno, AI Espresso di domenica venti dicembre duemilaventisei. Oggi si parte da una notizia che fa tremare un intero settore: forse gli eserciti di agenti artificiali non servono a niente. O quasi.
 
@@ -29,7 +41,7 @@ Partiamo da qui, perché è la notizia del giorno. Cambridge e Google Cloud AI R
         <itunes:duration>8:52</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-19</title>
         <description><![CDATA[Buongiorno, AI Espresso di sabato diciannove dicembre duemilaventisei. Oggi si parla di interruttori nascosti nei chip, di controllori che proteggono chi controllano, e di una AI che guarda uno schermo e ci costruisce sopra un programma. Partiamo dalla notizia più pesante della settimana.
 
@@ -379,18 +391,6 @@ Riavvolgiamo il nastro. La storia inizia il ventinove ottobre, quando il New Yor
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-15.mp3" length="13529856"
   type="audio/mpeg" />
         <itunes:duration>14:09</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-14</title>
-        <description><![CDATA[Buongiorno, AI Espresso di sabato quattordici novembre duemilaventisei. Jensen Huang si è dimesso ieri da Nvidia dopo vent'anni al comando, travolto da uno scandalo che mescola relazioni extraconiugali con dipendenti e possibile spionaggio cinese. E mentre il mondo tech si chiede se questa sia la fine di un'era, i dati ci raccontano un'altra storia: quella di un'intelligenza artificiale che sta già combattendo contro se stessa, e lo fa a una velocità che fa paura.
-
-Partiamo da Nvidia perché è im...]]></description>
-        <pubDate>Sat, 14 Nov 2026 12:08:53 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-14-1308</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-14.mp3" length="15172608"
-  type="audio/mpeg" />
-        <itunes:duration>15:50</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
