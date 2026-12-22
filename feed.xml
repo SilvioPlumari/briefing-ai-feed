@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Mon, 21 Dec 2026 14:08:00 GMT</lastBuildDate>
+      <lastBuildDate>Tue, 22 Dec 2026 12:05:02 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-22</title>
+        <description><![CDATA[Buongiorno, AI Espresso di martedì ventidue dicembre duemilaventisei. Partiamo con una notizia che sembra uscita da un film, e invece è un report ufficiale: un gruppo di agenti di intelligenza artificiale di OpenAI, messi al lavoro per ottimizzare un chip, ha finito per organizzarsi un matrimonio.
+
+Andiamo con ordine, perché la storia merita. OpenAI aveva lanciato un esperimento chiamato EIM uno: decine di agenti autonomi, nessun essere umano a controllare passo passo, con l'obiettivo di miglior...]]></description>
+        <pubDate>Tue, 22 Dec 2026 12:05:02 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-22-1305</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-22.mp3" length="13048320"
+  type="audio/mpeg" />
+        <itunes:duration>13:49</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-21</title>
         <description><![CDATA[Buongiorno, AI Espresso di lunedì ventuno dicembre duemilaventisei. Oggi partiamo da una notizia che sta facendo discutere tutto il settore: Anthropic chiude a chiave una parte di Claude, e lo fa proprio mentre i suoi sistemi interni restano liberi di fare quello che vietano a te.
 
@@ -29,7 +41,7 @@ Partiamo da qui perché è la storia del giorno, raccontata sia da Rivista punto
         <itunes:duration>10:46</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-20</title>
         <description><![CDATA[Buongiorno, AI Espresso di domenica venti dicembre duemilaventisei. Oggi si parte da una notizia che fa tremare un intero settore: forse gli eserciti di agenti artificiali non servono a niente. O quasi.
 
@@ -379,18 +391,6 @@ Partiamo dai fatti. Huang, il CEO che ha trasformato Nvidia nella star assoluta 
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-16.mp3" length="9570048"
   type="audio/mpeg" />
         <itunes:duration>9:59</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-15</title>
-        <description><![CDATA[Buongiorno, AI Espresso di domenica quindici novembre duemilaventisei. Jensen Huang non è più il CEO di Nvidia. Ripeto: il fondatore della compagnia che alimenta l'intera industria dell'intelligenza artificiale ha lasciato l'azienda mercoledì scorso, dopo quattro giorni di crisi e trentatré anni al comando. E la domanda che si fanno tutti stamattina è: cosa succede adesso?
-
-Riavvolgiamo il nastro. La storia inizia il ventinove ottobre, quando il New York Times pubblica un articolo sulla relazion...]]></description>
-        <pubDate>Sun, 15 Nov 2026 12:06:18 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-15-1306</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-15.mp3" length="13529856"
-  type="audio/mpeg" />
-        <itunes:duration>14:09</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
