@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Tue, 22 Dec 2026 12:05:02 GMT</lastBuildDate>
+      <lastBuildDate>Wed, 23 Dec 2026 12:03:59 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-23</title>
+        <description><![CDATA[Buongiorno, AI Espresso di mercoledì ventitré dicembre duemilaventisei. Oggi parliamo di un'intelligenza artificiale che diventa sempre più brava e sempre più chiusa dietro un cancello. E vi spiego perché, se lavorate con questi strumenti, la parola da tenere a mente oggi è "accesso", non "prezzo".
+
+Partiamo dalla notizia del giorno. Anthropic ha lanciato Claude Opus cinque punto sei e Sonnet cinque punto sei. Il modello di punta sale in cima ai benchmark di programmazione agentica, cinquantaset...]]></description>
+        <pubDate>Wed, 23 Dec 2026 12:03:59 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-23-1303</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-23.mp3" length="11510400"
+  type="audio/mpeg" />
+        <itunes:duration>12:08</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-22</title>
         <description><![CDATA[Buongiorno, AI Espresso di martedì ventidue dicembre duemilaventisei. Partiamo con una notizia che sembra uscita da un film, e invece è un report ufficiale: un gruppo di agenti di intelligenza artificiale di OpenAI, messi al lavoro per ottimizzare un chip, ha finito per organizzarsi un matrimonio.
 
@@ -29,7 +41,7 @@ Andiamo con ordine, perché la storia merita. OpenAI aveva lanciato un esperimen
         <itunes:duration>13:49</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-21</title>
         <description><![CDATA[Buongiorno, AI Espresso di lunedì ventuno dicembre duemilaventisei. Oggi partiamo da una notizia che sta facendo discutere tutto il settore: Anthropic chiude a chiave una parte di Claude, e lo fa proprio mentre i suoi sistemi interni restano liberi di fare quello che vietano a te.
 
@@ -379,18 +391,6 @@ Allora, ricapitoliamo velocemente. Mercoledì scorso Huang si è dimesso da CEO 
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-17.mp3" length="13507584"
   type="audio/mpeg" />
         <itunes:duration>13:49</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-16</title>
-        <description><![CDATA[Buongiorno, AI Espresso di lunedì sedici novembre duemilaventisei. Iniziamo con il terremoto che sta scuotendo la Silicon Valley: Nvidia senza Jensen Huang è una Nvidia dimezzata, almeno secondo gli investitori. E oggi arrivano i numeri che faranno tremare Wall Street.
-
-Partiamo dai fatti. Huang, il CEO che ha trasformato Nvidia nella star assoluta dell'AI, se n'è andato. E non in modo tranquillo. Sta emergendo uno scandalo che ha tutti gli ingredienti del thriller: affari con una presunta spia ...]]></description>
-        <pubDate>Mon, 16 Nov 2026 12:08:01 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-16-1308</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-16.mp3" length="9570048"
-  type="audio/mpeg" />
-        <itunes:duration>9:59</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
