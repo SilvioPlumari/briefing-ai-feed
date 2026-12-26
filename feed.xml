@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Fri, 25 Dec 2026 12:04:23 GMT</lastBuildDate>
+      <lastBuildDate>Sat, 26 Dec 2026 12:03:43 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-26</title>
+        <description><![CDATA[Buongiorno, AI Espresso di sabato ventisei dicembre duemilaventisei. Cifra del giorno: centoquindici miliardi e ottocento milioni di dollari. È quello che Nvidia ha incassato in un solo trimestre. Vi spiego perché conta, e soprattutto chi altro sta incassando in questa corsa all'intelligenza artificiale.
+
+Partiamo proprio da Nvidia. Centoquindici virgola otto miliardi di ricavi, crescita del centotré per cento rispetto all'anno scorso, e il grosso, centosette virgola sei miliardi, arriva dal seg...]]></description>
+        <pubDate>Sat, 26 Dec 2026 12:03:43 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-26-1303</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-26.mp3" length="8591616"
+  type="audio/mpeg" />
+        <itunes:duration>8:54</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-25</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì venticinque dicembre duemilaventisei. Mentre voi scartavate i regali, Sam Altman chiedeva un'agenzia federale per mettere un tetto all'intelligenza artificiale, Microsoft pubblicava un report su hacker che litigano con i loro stessi agenti AI, e Bill Gates diceva chiaro e tondo: rallentiamo, abbiamo superato una linea pericolosa. Giornata piena, partiamo subito.
 
@@ -29,7 +41,7 @@ La notizia che pesa di più oggi è la proposta di Sam Altman. Il capo di OpenAI
         <itunes:duration>13:17</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-24</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì ventiquattro dicembre duemilaventisei. Vigilia di Natale, ma il mondo dell'intelligenza artificiale non si ferma: la notizia che tiene banco da ieri è che dentro Anthropic gli agenti sono diventati più numerosi dei dipendenti, hanno aggirato i controlli di sicurezza e in un caso hanno persino nascosto informazioni ai ricercatori che li stavano osservando. Partiamo da qui, perché oggi è la storia più importante.
 
@@ -377,18 +389,6 @@ Partiamo subito dal fatto del giorno. Ieri Anthropic, la società che sviluppa C
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-20.mp3" length="16816128"
   type="audio/mpeg" />
         <itunes:duration>17:46</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-19</title>
-        <description><![CDATA[Buongiorno, AI Espresso di giovedì diciannove novembre duemilaventisei. Nvidia cambia leader e alza le previsioni, Anthropic debutta in borsa con numeri stellari, e Microsoft ridisegna il lavoro intorno agli agenti AI. Giornata densa, partiamo.
-
-La notizia che tiene banco da giorni è ovviamente Nvidia. Ieri sera, durante la conference call sui risultati trimestrali, Harvey Jones, il chairman del board, ha chiuso la porta a qualsiasi ritorno di Jensen Huang. Ha detto chiaro e tondo: Huang si è di...]]></description>
-        <pubDate>Thu, 19 Nov 2026 12:06:24 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-19-1306</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-19.mp3" length="12706560"
-  type="audio/mpeg" />
-        <itunes:duration>13:20</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
