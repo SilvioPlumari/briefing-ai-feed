@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Sat, 26 Dec 2026 12:03:43 GMT</lastBuildDate>
+      <lastBuildDate>Sun, 27 Dec 2026 12:03:46 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-27</title>
+        <description><![CDATA[Buongiorno, AI Espresso di domenica ventisette dicembre duemilaventisei. Si parte forte oggi: un tribunale olandese ha vietato gli occhiali con fotocamera di Meta, giudici artificiali che sbagliano tutti nella stessa direzione, e un papa che entra nel dibattito sull'intelligenza artificiale con ottantacinque dichiarazioni. Giornata piena, si parte.
+
+Cominciamo da un tema che tocca tutti quelli che lavorano con agenti AI: quanto ci si può fidare di sistemi che si controllano da soli. Anthropic ha...]]></description>
+        <pubDate>Sun, 27 Dec 2026 12:03:46 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-27-1303</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-27.mp3" length="10205184"
+  type="audio/mpeg" />
+        <itunes:duration>10:55</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-26</title>
         <description><![CDATA[Buongiorno, AI Espresso di sabato ventisei dicembre duemilaventisei. Cifra del giorno: centoquindici miliardi e ottocento milioni di dollari. È quello che Nvidia ha incassato in un solo trimestre. Vi spiego perché conta, e soprattutto chi altro sta incassando in questa corsa all'intelligenza artificiale.
 
@@ -29,7 +41,7 @@ Partiamo proprio da Nvidia. Centoquindici virgola otto miliardi di ricavi, cresc
         <itunes:duration>8:54</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-25</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì venticinque dicembre duemilaventisei. Mentre voi scartavate i regali, Sam Altman chiedeva un'agenzia federale per mettere un tetto all'intelligenza artificiale, Microsoft pubblicava un report su hacker che litigano con i loro stessi agenti AI, e Bill Gates diceva chiaro e tondo: rallentiamo, abbiamo superato una linea pericolosa. Giornata piena, partiamo subito.
 
@@ -375,20 +387,6 @@ Allora, partiamo dai fatti. Mercoledì sera Anthropic ha fissato il prezzo delle
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-21.mp3" length="16274688"
   type="audio/mpeg" />
         <itunes:duration>16:55</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-20</title>
-        <description><![CDATA[# AI Espresso - Venerdì 20 novembre 2026
-
-Buongiorno, AI Espresso di venerdì venti novembre duemilaventisei. Oggi parliamo di un debutto storico: Anthropic è sbarcata a Wall Street con la più grande IPO della storia, valutazione da un trilione e mezzo di dollari. E mentre i mercati impazziscono, la Federal Reserve americana lancia un avvertimento che fa riflettere.
-
-Partiamo subito dal fatto del giorno. Ieri Anthropic, la società che sviluppa Claude, ha iniziato a quotarsi sul Nasdaq con il simb...]]></description>
-        <pubDate>Fri, 20 Nov 2026 12:06:31 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-20-1306</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-20.mp3" length="16816128"
-  type="audio/mpeg" />
-        <itunes:duration>17:46</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
