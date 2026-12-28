@@ -16,8 +16,22 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Sun, 27 Dec 2026 12:03:46 GMT</lastBuildDate>
+      <lastBuildDate>Mon, 28 Dec 2026 12:04:17 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-28</title>
+        <description><![CDATA[Buongiorno, AI Espresso di lunedì ventotto dicembre duemilaventisei. Oggi parliamo di chi comanda davvero nell'intelligenza artificiale, e la risposta non è così scontata come sembra: chi vende i chip sta diventando anche chi li usa per farti concorrenza. Partiamo da lì.
+
+Nvidia, il fornitore che diventa concorrente
+
+Nvidia vende i processori su cui si addestrano quasi tutti i modelli di intelligenza artificiale del pianeta. Fin qui niente di nuovo. Ma negli ultimi mesi l'azienda ha fatto un sal...]]></description>
+        <pubDate>Mon, 28 Dec 2026 12:04:17 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-28-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-28.mp3" length="11195520"
+  type="audio/mpeg" />
+        <itunes:duration>11:56</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-27</title>
         <description><![CDATA[Buongiorno, AI Espresso di domenica ventisette dicembre duemilaventisei. Si parte forte oggi: un tribunale olandese ha vietato gli occhiali con fotocamera di Meta, giudici artificiali che sbagliano tutti nella stessa direzione, e un papa che entra nel dibattito sull'intelligenza artificiale con ottantacinque dichiarazioni. Giornata piena, si parte.
 
@@ -29,7 +43,7 @@ Cominciamo da un tema che tocca tutti quelli che lavorano con agenti AI: quanto 
         <itunes:duration>10:55</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-26</title>
         <description><![CDATA[Buongiorno, AI Espresso di sabato ventisei dicembre duemilaventisei. Cifra del giorno: centoquindici miliardi e ottocento milioni di dollari. È quello che Nvidia ha incassato in un solo trimestre. Vi spiego perché conta, e soprattutto chi altro sta incassando in questa corsa all'intelligenza artificiale.
 
@@ -375,18 +389,6 @@ La storia è quella di n8n, una piattaforma tedesca di orchestrazione AI che in 
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-22.mp3" length="8497920"
   type="audio/mpeg" />
         <itunes:duration>8:43</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-21</title>
-        <description><![CDATA[Buongiorno, AI Espresso di sabato ventuno novembre duemilaventisei. Ieri è successo qualcosa che non si vedeva da anni: la più grande IPO della storia ha aperto in gloria e chiuso quasi in cenere, trascinando con sé tutto il mercato tech. Parliamo di Anthropic, e parliamo di una giornata che ha cambiato le carte in tavola.
-
-Allora, partiamo dai fatti. Mercoledì sera Anthropic ha fissato il prezzo delle sue azioni a ottantatré dollari, sopra la forchetta prevista. Giovedì mattina, campanella del ...]]></description>
-        <pubDate>Sat, 21 Nov 2026 12:05:29 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-21-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-21.mp3" length="16274688"
-  type="audio/mpeg" />
-        <itunes:duration>16:55</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
