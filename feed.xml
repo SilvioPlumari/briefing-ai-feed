@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Tue, 29 Dec 2026 12:04:18 GMT</lastBuildDate>
+      <lastBuildDate>Wed, 30 Dec 2026 12:04:47 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-30</title>
+        <description><![CDATA[Buongiorno, AI Espresso di mercoledì trenta dicembre duemilaventisei. Oggi parliamo di cinque amministratori delegati convocati al Congresso americano, di un furto di codice in casa Google che fa discutere parecchio, di un dirigente Meta che si scusa per frasi imbarazzanti, e di Anthropic che continua a litigare con i suoi stessi clienti. Partiamo.
+
+La notizia più grossa arriva da Washington. La Camera dei Rappresentanti, ora a maggioranza democratica, ha annunciato la prima grande audizione del...]]></description>
+        <pubDate>Wed, 30 Dec 2026 12:04:47 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-30-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-30.mp3" length="12559872"
+  type="audio/mpeg" />
+        <itunes:duration>13:37</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-29</title>
         <description><![CDATA[Buongiorno, AI Espresso di martedì ventinove dicembre duemilaventisei. Giornata pesante oggi, si parte dalla geopolitica più dura: Taiwan, Cina, e una frase di Trump che ha fatto tremare i mercati dei chip.
 
@@ -29,7 +41,7 @@ Partiamo da lì. Nel weekend gli Stati Uniti hanno lanciato un attacco missilist
         <itunes:duration>12:53</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-28</title>
         <description><![CDATA[Buongiorno, AI Espresso di lunedì ventotto dicembre duemilaventisei. Oggi parliamo di chi comanda davvero nell'intelligenza artificiale, e la risposta non è così scontata come sembra: chi vende i chip sta diventando anche chi li usa per farti concorrenza. Partiamo da lì.
 
@@ -375,20 +387,6 @@ Partiamo dal terremoto NVIDIA. Ieri mattina il consiglio di amministrazione ha v
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-24.mp3" length="16106112"
   type="audio/mpeg" />
         <itunes:duration>16:43</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-23</title>
-        <description><![CDATA[# AI ESPRESSO - Lunedì 23 novembre 2026
-
-Buongiorno, AI Espresso di lunedì ventitre novembre duemilaventisei. Venerdì scorso Wall Street ha avuto un venerdì nero per l'intelligenza artificiale. Nvidia, AMD, Broadcom giù tra il dodici e il sedici percento. Anthropic, che era appena sbarcata al Nasdaq, è crollata il secondo giorno di contrattazioni. E nel weekend tutti a chiedersi: la bolla dell'AI si sta finalmente sgonfiando?
-
-Partiamo proprio da qui, perché quello che è successo venerdì raccont...]]></description>
-        <pubDate>Mon, 23 Nov 2026 14:07:52 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-23-1507</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-23.mp3" length="12086784"
-  type="audio/mpeg" />
-        <itunes:duration>12:54</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
