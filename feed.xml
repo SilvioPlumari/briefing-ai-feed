@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Wed, 30 Dec 2026 12:04:47 GMT</lastBuildDate>
+      <lastBuildDate>Thu, 31 Dec 2026 12:04:53 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2026-12-31</title>
+        <description><![CDATA[Buongiorno, AI Espresso di giovedì trentun dicembre duemilaventisei. Ultimo giorno dell'anno, e il mondo dell'intelligenza artificiale ce lo ricorda con una notizia che fa rumore: Google ha ammesso che qualcuno le ha rubato il codice sorgente dei suoi modelli Gemini più potenti. Partiamo da qui, e ce n'è parecchia di carne al fuoco.
+
+Allora, cosa è successo. Google ha confermato un'intrusione informatica avvenuta tra il ventiquattro e il venticinque dicembre, quindi proprio sotto Natale. Un atta...]]></description>
+        <pubDate>Thu, 31 Dec 2026 12:04:53 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2026-12-31-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-12-31.mp3" length="11926272"
+  type="audio/mpeg" />
+        <itunes:duration>12:40</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-30</title>
         <description><![CDATA[Buongiorno, AI Espresso di mercoledì trenta dicembre duemilaventisei. Oggi parliamo di cinque amministratori delegati convocati al Congresso americano, di un furto di codice in casa Google che fa discutere parecchio, di un dirigente Meta che si scusa per frasi imbarazzanti, e di Anthropic che continua a litigare con i suoi stessi clienti. Partiamo.
 
@@ -29,7 +41,7 @@ La notizia più grossa arriva da Washington. La Camera dei Rappresentanti, ora a
         <itunes:duration>13:37</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-29</title>
         <description><![CDATA[Buongiorno, AI Espresso di martedì ventinove dicembre duemilaventisei. Giornata pesante oggi, si parte dalla geopolitica più dura: Taiwan, Cina, e una frase di Trump che ha fatto tremare i mercati dei chip.
 
@@ -373,20 +385,6 @@ Partiamo dai fatti. Lunedì sera il consiglio di amministrazione di Nvidia ha an
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-25.mp3" length="15668736"
   type="audio/mpeg" />
         <itunes:duration>16:16</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-24</title>
-        <description><![CDATA[# AI Espresso - Martedì 24 novembre 2026
-
-Buongiorno, AI Espresso di martedì ventiquattro novembre duemilaventisei. Jensen Huang è tornato. Dopo sei giorni fuori da NVIDIA, il fondatore è di nuovo al comando, e dietro questa inversione a U c'è direttamente Donald Trump. Ma andiamo con ordine, perché oggi abbiamo una giornata densa.
-
-Partiamo dal terremoto NVIDIA. Ieri mattina il consiglio di amministrazione ha votato all'unanimità per reintegrare Jensen Huang come amministratore delegato, presid...]]></description>
-        <pubDate>Tue, 24 Nov 2026 12:05:29 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-24-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-24.mp3" length="16106112"
-  type="audio/mpeg" />
-        <itunes:duration>16:43</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
