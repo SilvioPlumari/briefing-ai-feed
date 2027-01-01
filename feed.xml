@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Thu, 31 Dec 2026 12:04:53 GMT</lastBuildDate>
+      <lastBuildDate>Fri, 01 Jan 2027 12:04:56 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2027-01-01</title>
+        <description><![CDATA[Buongiorno, AI Espresso di venerdì primo gennaio duemilaventisette. Primo giorno dell'anno nuovo, e la notizia top è che il duemilaventisei si è chiuso con un conto alla rovescia pieno di promesse mancate: da OpenAI a Tesla, passando per SpaceX, il mondo dell'intelligenza artificiale arriva al traguardo di fine anno con parecchi compiti non consegnati. Partiamo da lì.
+
+OpenAI, prima di tutto. L'azienda di ChatGPT puntava a chiudere entro ieri sera un round da venti miliardi di dollari, con una v...]]></description>
+        <pubDate>Fri, 01 Jan 2027 12:04:56 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2027-01-01-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2027-01-01.mp3" length="10733568"
+  type="audio/mpeg" />
+        <itunes:duration>11:25</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2026-12-31</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì trentun dicembre duemilaventisei. Ultimo giorno dell'anno, e il mondo dell'intelligenza artificiale ce lo ricorda con una notizia che fa rumore: Google ha ammesso che qualcuno le ha rubato il codice sorgente dei suoi modelli Gemini più potenti. Partiamo da qui, e ce n'è parecchia di carne al fuoco.
 
@@ -29,7 +41,7 @@ Allora, cosa è successo. Google ha confermato un'intrusione informatica avvenut
         <itunes:duration>12:40</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-30</title>
         <description><![CDATA[Buongiorno, AI Espresso di mercoledì trenta dicembre duemilaventisei. Oggi parliamo di cinque amministratori delegati convocati al Congresso americano, di un furto di codice in casa Google che fa discutere parecchio, di un dirigente Meta che si scusa per frasi imbarazzanti, e di Anthropic che continua a litigare con i suoi stessi clienti. Partiamo.
 
@@ -373,18 +385,6 @@ Partiamo proprio da qui, perché la vicenda Nvidia racconta molto di dove siamo 
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-26.mp3" length="12773376"
   type="audio/mpeg" />
         <itunes:duration>13:17</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-25</title>
-        <description><![CDATA[Buongiorno, AI Espresso di mercoledì venticinque novembre duemilaventisei. Jensen Huang è tornato. Dopo undici giorni di caos, il CEO di Nvidia è di nuovo al suo posto, i mercati festeggiano con un rally a due cifre, e improvvisamente tutti fanno finta che non sia successo niente. Ma le domande sul tavolo sono ancora molte, e alcune risposte arrivate ieri fanno più rumore del silenzio.
-
-Partiamo dai fatti. Lunedì sera il consiglio di amministrazione di Nvidia ha annunciato la reintegrazione di J...]]></description>
-        <pubDate>Wed, 25 Nov 2026 12:08:07 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-25-1308</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-25.mp3" length="15668736"
-  type="audio/mpeg" />
-        <itunes:duration>16:16</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
