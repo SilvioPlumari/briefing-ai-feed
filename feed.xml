@@ -16,8 +16,20 @@
       </itunes:owner>
       <itunes:category text="Technology" />
       <itunes:explicit>false</itunes:explicit>
-      <lastBuildDate>Fri, 01 Jan 2027 12:04:56 GMT</lastBuildDate>
+      <lastBuildDate>Sat, 02 Jan 2027 12:04:50 GMT</lastBuildDate>
       <item>
+        <title>AI Espresso - 2027-01-02</title>
+        <description><![CDATA[Buongiorno, AI Espresso di sabato due gennaio duemilaventisette. Si riparte dopo le feste e si riparte con una domanda che ci accompagnerà per tutto l'anno: chi risponde quando l'intelligenza artificiale sbaglia, o quando qualcuno la usa male? Partiamo da qui.
+
+Il Presidente Mattarella, nel suo messaggio di fine anno, ha messo insieme tre parole che di solito non si sentono vicine: intelligenza artificiale, responsabilità e concentrazione del potere. Non è un dettaglio. Il Presidente ha collegat...]]></description>
+        <pubDate>Sat, 02 Jan 2027 12:04:50 GMT</pubDate>
+        <guid isPermaLink="false">espresso-2027-01-02-1304</guid>
+        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2027-01-02.mp3" length="8872320"
+  type="audio/mpeg" />
+        <itunes:duration>9:29</itunes:duration>
+        <itunes:explicit>false</itunes:explicit>
+      </item>
+  <item>
         <title>AI Espresso - 2027-01-01</title>
         <description><![CDATA[Buongiorno, AI Espresso di venerdì primo gennaio duemilaventisette. Primo giorno dell'anno nuovo, e la notizia top è che il duemilaventisei si è chiuso con un conto alla rovescia pieno di promesse mancate: da OpenAI a Tesla, passando per SpaceX, il mondo dell'intelligenza artificiale arriva al traguardo di fine anno con parecchi compiti non consegnati. Partiamo da lì.
 
@@ -29,7 +41,7 @@ OpenAI, prima di tutto. L'azienda di ChatGPT puntava a chiudere entro ieri sera 
         <itunes:duration>11:25</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
-  <item>
+<item>
         <title>AI Espresso - 2026-12-31</title>
         <description><![CDATA[Buongiorno, AI Espresso di giovedì trentun dicembre duemilaventisei. Ultimo giorno dell'anno, e il mondo dell'intelligenza artificiale ce lo ricorda con una notizia che fa rumore: Google ha ammesso che qualcuno le ha rubato il codice sorgente dei suoi modelli Gemini più potenti. Partiamo da qui, e ce n'è parecchia di carne al fuoco.
 
@@ -373,18 +385,6 @@ Allora, ricapitoliamo questa storia assurda. Jensen Huang si dimette da Nvidia, 
         <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-27.mp3" length="12061824"
   type="audio/mpeg" />
         <itunes:duration>12:39</itunes:duration>
-        <itunes:explicit>false</itunes:explicit>
-      </item>
-<item>
-        <title>AI Espresso - 2026-11-26</title>
-        <description><![CDATA[Buongiorno, AI Espresso di giovedì ventisei novembre duemilaventisei. Mentre il mercato tech vive una delle settimane più volatili degli ultimi anni, Jensen Huang si scusa con i dipendenti Nvidia e annuncia di essere in terapia quotidiana. E quella che sembrava una telenovela aziendale si trasforma in un caso di governance che sta facendo tremare Wall Street.
-
-Partiamo proprio da qui, perché la vicenda Nvidia racconta molto di dove siamo arrivati. Ieri pomeriggio, alla prima riunione aziendale d...]]></description>
-        <pubDate>Thu, 26 Nov 2026 12:05:33 GMT</pubDate>
-        <guid isPermaLink="false">espresso-2026-11-26-1305</guid>
-        <enclosure url="https://silvioplumari.github.io/briefing-ai-feed/episodes/ai-espresso-2026-11-26.mp3" length="12773376"
-  type="audio/mpeg" />
-        <itunes:duration>13:17</itunes:duration>
         <itunes:explicit>false</itunes:explicit>
       </item>
     </channel>
